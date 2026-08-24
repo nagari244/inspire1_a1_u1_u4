@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full bg-slate-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activité FLE A1 : C'est / Ce sont vs Il est / Elle est / Ils sont</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        oif: {
+                            blue: '#0072CE',
+                            red: '#E30613',
+                            yellow: '#FFD100',
+                            green: '#009640',
+                            purple: '#782F8E'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .oif-gradient-bar {
+            background: linear-gradient(90deg, #0072CE 0%, #009640 25%, #FFD100 50%, #E30613 75%, #782F8E 100%);
+        }
+        .drop-zone-active {
+            border-color: #0072CE !important;
+            background-color: #f0f9ff !important;
+            box-shadow: inset 0 0 10px rgba(0, 114, 206, 0.15);
+        }
+        .draggable-item {
+            cursor: grab;
+            touch-action: manipulation;
+            user-select: none;
+        }
+        .draggable-item:active {
+            cursor: grabbing;
+        }
+        .scrollbar-none::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-none {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="h-full flex flex-col font-sans text-slate-800 bg-slate-50">
+    <!-- Top OIF Color Band -->
+    <div class="h-2.5 w-full oif-gradient-bar"></div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" onclick="alert('Retour à l\'index principal des activités.'); return false;" class="inline-flex items-center gap-2 text-slate-600 hover:text-oif-blue transition-colors font-semibold text-sm sm:text-base group">
+                <div class="w-9 h-9 rounded-xl bg-slate-100 group-hover:bg-blue-50 flex items-center justify-center transition-colors shadow-2xs">
+                    <i class="fa-solid fa-arrow-left text-slate-600 group-hover:text-oif-blue"></i>
+                </div>
+                <span>Retour à l'index</span>
+            </a>
+            
+            <div class="flex items-center gap-3">
+                <div class="hidden sm:flex items-center gap-2 px-3.5 py-1.5 bg-slate-100 rounded-full text-xs font-bold text-slate-700">
+                    <span class="w-2.5 h-2.5 rounded-full bg-oif-green"></span>
+                    Niveau A1 (CECRL)
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex flex-col gap-8">
+        
+        <!-- Hero Section -->
+        <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-blue-100 via-purple-100 to-amber-100 rounded-bl-full opacity-40 -z-0"></div>
+            <div class="relative z-10 max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-oif-blue text-xs font-bold uppercase tracking-wider mb-3">
+                    <i class="fa-solid fa-graduation-cap"></i> Grammaire FLE - Niveau A1
+                </div>
+                <h1 class="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight mb-3">
+                    Présenter et Décrire : <span class="text-oif-blue">C'est / Ce sont</span> vs <span class="text-oif-purple">Il est / Elle est / Ils sont</span>
+                </h1>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                    Complétez chaque structure en faisant glisser ou en cliquant sur la bonne suite d'idée !
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 1: Tableau Explicatif Accessible A1 -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="border-b border-slate-200 bg-slate-50/80 p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-oif-blue/10 text-oif-blue flex items-center justify-center font-bold text-lg shadow-2xs">
+                        1
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900">Tableau Explicatif (Règle Grammaticale A1)</h2>
+                        <p class="text-xs sm:text-sm text-slate-500">Comment choisir la bonne structure ?</p>
+                    </div>
+                </div>
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-800 bg-amber-50 px-3.5 py-1.5 rounded-xl border border-amber-200">
+                    <i class="fa-solid fa-lightbulb text-amber-500"></i> Repère Facile
+                </span>
+            </div>
+
+            <div class="p-4 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card 1: C'EST / CE SONT -->
+                <div class="rounded-xl border-2 border-oif-blue/30 bg-blue-50/20 p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-oif-blue text-white font-extrabold text-base rounded-lg shadow-2xs">
+                                C'est... / Ce sont...
+                            </span>
+                            <span class="text-xs font-bold uppercase text-oif-blue tracking-wide bg-blue-100 px-2.5 py-1 rounded-md">Pour IDENTIFIER</span>
+                        </div>
+                        <p class="text-sm text-slate-700 mb-4 font-medium">
+                            On utilise <strong>C'est</strong> (singulier) ou <strong>Ce sont</strong> (pluriel) suivis de :
+                        </p>
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex items-center gap-2 bg-white p-2.5 rounded-lg border border-blue-100 shadow-2xs">
+                                <i class="fa-solid fa-circle-check text-oif-blue"></i>
+                                <span><strong>Un nom propre :</strong> <em>C'est Marie Curie / C'est Harry Potter</em></span>
+                            </li>
+                            <li class="flex items-center gap-2 bg-white p-2.5 rounded-lg border border-blue-100 shadow-2xs">
+                                <i class="fa-solid fa-circle-check text-oif-blue"></i>
+                                <span><strong>Un article + Nom :</strong> <em>C'est une peintre / Ce sont des personnages</em></span>
+                            </li>
+                            <li class="flex items-center gap-2 bg-white p-2.5 rounded-lg border border-blue-100 shadow-2xs">
+                                <i class="fa-solid fa-circle-check text-oif-blue"></i>
+                                <span><strong>Un adjectif possessif + Nom :</strong> <em>C'est mon personnage préféré / C'est la femme de...</em></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: IL EST / ELLE EST / ILS SONT -->
+                <div class="rounded-xl border-2 border-oif-purple/30 bg-purple-50/20 p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-oif-purple text-white font-extrabold text-base rounded-lg shadow-2xs">
+                                Il est... / Elle est... / Ils sont...
+                            </span>
+                            <span class="text-xs font-bold uppercase text-oif-purple tracking-wide bg-purple-100 px-2.5 py-1 rounded-md">Pour DÉCRIRE</span>
+                        </div>
+                        <p class="text-sm text-slate-700 mb-4 font-medium">
+                            On utilise les pronoms avec le verbe être directement suivis de :
+                        </p>
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex items-center gap-2 bg-white p-2.5 rounded-lg border border-purple-100 shadow-2xs">
+                                <i class="fa-solid fa-circle-check text-oif-purple"></i>
+                                <span><strong>Un adjectif qualificatif :</strong> <em>Elle est intelligente / Ils sont drôles</em></span>
+                            </li>
+                            <li class="flex items-center gap-2 bg-white p-2.5 rounded-lg border border-purple-100 shadow-2xs">
+                                <i class="fa-solid fa-circle-check text-oif-purple"></i>
+                                <span><strong>Une nationalité :</strong> <em>Elle est franco-polonaise / Ils sont belges</em></span>
+                            </li>
+                            <li class="flex items-center gap-2 bg-white p-2.5 rounded-lg border border-purple-100 shadow-2xs">
+                                <i class="fa-solid fa-circle-check text-oif-purple"></i>
+                                <span><strong>Une profession sans article :</strong> <em>Elle est chimiste / Il est magicien</em></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Activité Interactive par Personnage -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="border-b border-slate-200 bg-slate-50/80 p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-oif-green/10 text-oif-green flex items-center justify-center font-bold text-lg shadow-2xs">
+                        2
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900">Activité Pratique : Complétez les espaces</h2>
+                        <p class="text-xs sm:text-sm text-slate-500">Glissez ou cliquez sur l'idée pour compléter chaque amorce !</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Tabs for Characters -->
+                <div class="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0 scrollbar-none">
+                    <button onclick="selectTab('marie')" id="tab-marie" class="char-tab px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm whitespace-nowrap transition-all flex items-center gap-2 border border-slate-200 bg-white text-slate-700 shadow-2xs hover:border-oif-blue">
+                        <span class="w-2.5 h-2.5 rounded-full bg-oif-blue"></span> Marie Curie
+                    </button>
+                    <button onclick="selectTab('frida')" id="tab-frida" class="char-tab px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm whitespace-nowrap transition-all flex items-center gap-2 border border-slate-200 bg-white text-slate-700 shadow-2xs hover:border-oif-blue">
+                        <span class="w-2.5 h-2.5 rounded-full bg-oif-red"></span> Frida Kahlo
+                    </button>
+                    <button onclick="selectTab('harry')" id="tab-harry" class="char-tab px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm whitespace-nowrap transition-all flex items-center gap-2 border border-slate-200 bg-white text-slate-700 shadow-2xs hover:border-oif-blue">
+                        <span class="w-2.5 h-2.5 rounded-full bg-oif-yellow"></span> Harry Potter
+                    </button>
+                    <button onclick="selectTab('schtroumpfs')" id="tab-schtroumpfs" class="char-tab px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm whitespace-nowrap transition-all flex items-center gap-2 border border-slate-200 bg-white text-slate-700 shadow-2xs hover:border-oif-blue">
+                        <span class="w-2.5 h-2.5 rounded-full bg-oif-purple"></span> Les Schtroumpfs
+                    </button>
+                </div>
+            </div>
+
+            <!-- Active Character Workspace -->
+            <div class="p-4 sm:p-8">
+                
+                <!-- Character Container Dynamic Injection -->
+                <div id="character-workspace">
+                    <!-- Javascript populates active character module here -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 3: Auto-évaluation Rapide -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-xl bg-oif-yellow/20 text-yellow-800 flex items-center justify-center font-bold text-lg shadow-2xs">
+                    3
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900">Quiz de Validation Rapide</h2>
+                    <p class="text-xs sm:text-sm text-slate-500">Choisissez la bonne amorce pour chaque complément d'idée.</p>
+                </div>
+            </div>
+
+            <div id="quiz-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Quiz questions populated dynamically -->
+            </div>
+
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
+                <span id="quiz-result-text" class="text-sm font-bold text-slate-700"></span>
+                <button onclick="checkQuiz()" class="px-6 py-2.5 rounded-xl bg-oif-blue text-white font-bold text-sm shadow-md hover:bg-blue-700 active:scale-95 transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-award"></i> Valider le Quiz
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer with Official Signature & OIF Branding -->
+    <footer class="bg-white border-t border-slate-200 mt-12 py-6 text-slate-600 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            
+            <div class="flex items-center gap-3">
+                <!-- OIF Ring Symbol colors -->
+                <div class="flex items-center gap-1">
+                    <span class="w-3 h-3 rounded-full bg-oif-blue"></span>
+                    <span class="w-3 h-3 rounded-full bg-oif-green"></span>
+                    <span class="w-3 h-3 rounded-full bg-oif-yellow"></span>
+                    <span class="w-3 h-3 rounded-full bg-oif-red"></span>
+                    <span class="w-3 h-3 rounded-full bg-oif-purple"></span>
+                </div>
+                <span class="text-xs text-slate-500 font-medium">Activité FLE - Organisation Internationale de la Francophonie (OIF)</span>
+            </div>
+
+            <!-- Mandatory Requested Signature -->
+            <div class="text-center sm:text-right font-semibold text-slate-700 text-xs sm:text-sm bg-slate-50 px-4 py-2 rounded-xl border border-slate-200 shadow-2xs">
+                <i class="fa-solid fa-pen-nib text-oif-blue mr-1.5"></i>
+                conception pédagogique : <span class="text-slate-900 font-extrabold">Nadia Aguilar Neri via Gemini</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data definitions with shuffled items to stimulate analytical thinking
+        const charactersData = {
+            marie: {
+                id: 'marie',
+                name: 'Marie Curie',
+                badge: 'Chimiste & Physicienne',
+                desc: 'Pionnière de la science moderne.',
+                image: 'mariecurie.jpg',
+                fallbackIcon: 'fa-atom',
+                prefix1: "C'est",
+                prefix2: "Elle est",
+                pronounType: "féminin singulier",
+                items: [
+                    { id: 'm5', text: "franco-polonaise", target: "ilest", hint: "Est une nationalité (adjectif), s'utilise avec « Elle est »." },
+                    { id: 'm1', text: "Marie Curie", target: "cest", hint: "Un nom propre s'utilise avec « C'est »." },
+                    { id: 'm7', text: "intelligente", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Elle est »." },
+                    { id: 'm2', text: "la première femme professeure de la Sorbonne", target: "cest", hint: "Contient un article défini (la) + nom, s'utilise avec « C'est »." },
+                    { id: 'm6', text: "chimiste et physicienne", target: "ilest", hint: "Est une profession utilisée sans article, s'utilise avec « Elle est »." },
+                    { id: 'm3', text: "une inspiration pour les nouvelles générations", target: "cest", hint: "Contient un article indéfini (une) + nom, s'utilise avec « C'est »." },
+                    { id: 'm8', text: "disciplinée", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Elle est »." },
+                    { id: 'm4', text: "une femme exemplaire", target: "cest", hint: "Contient un article indéfini (une) + nom, s'utilise avec « C'est »." }
+                ]
+            },
+            frida: {
+                id: 'frida',
+                name: 'Frida Kahlo',
+                badge: 'Peintre mexicaine',
+                desc: 'Artiste peintre emblématique du Mexique.',
+                image: 'fridakahlo.jpg',
+                fallbackIcon: 'fa-palette',
+                prefix1: "C'est",
+                prefix2: "Elle est",
+                pronounType: "féminin singulier",
+                items: [
+                    { id: 'f6', text: "sensible", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Elle est »." },
+                    { id: 'f1', text: "Frida Kahlo", target: "cest", hint: "Un nom propre s'utilise avec « C'est »." },
+                    { id: 'f8', text: "peintre", target: "ilest", hint: "Est une profession exprimée sans article, s'utilise avec « Elle est »." },
+                    { id: 'f2', text: "une peintre mexicaine", target: "cest", hint: "Contient l'article « une » + nom, s'utilise avec « C'est »." },
+                    { id: 'f7', text: "courageuse", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Elle est »." },
+                    { id: 'f3', text: "l'artiste préférée des Mexicains", target: "cest", hint: "Contient l'article « l' » + nom, s'utilise avec « C'est »." },
+                    { id: 'f4', text: "la femme de Diego Rivera", target: "cest", hint: "Indique une relation / identité avec l'article « la », s'utilise avec « C'est »." },
+                    { id: 'f5', text: "une peintre célèbre", target: "cest", hint: "Contient l'article « une » + nom, s'utilise avec « C'est »." }
+                ]
+            },
+            harry: {
+                id: 'harry',
+                name: 'Harry Potter',
+                badge: 'Magicien',
+                desc: 'Le célèbre sorcier de Gryffondor.',
+                image: 'harrypotter.jpg',
+                fallbackIcon: 'fa-wand-magic-sparkles',
+                prefix1: "C'est",
+                prefix2: "Il est",
+                pronounType: "masculin singulier",
+                items: [
+                    { id: 'h5', text: "britannique", target: "ilest", hint: "Est une nationalité (adjectif), s'utilise avec « Il est »." },
+                    { id: 'h1', text: "Harry Potter", target: "cest", hint: "Un nom propre s'utilise avec « C'est »." },
+                    { id: 'h7', text: "intelligent", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Il est »." },
+                    { id: 'h2', text: "un magicien", target: "cest", hint: "Contient un article indéfini (un) + nom, s'utilise avec « C'est »." },
+                    { id: 'h6', text: "magicien", target: "ilest", hint: "Est un métier / statut sans article, s'utilise avec « Il est »." },
+                    { id: 'h3', text: "le plus important magicien de sa génération", target: "cest", hint: "Contient l'article défini (le) + superlatif + nom, s'utilise avec « C'est »." },
+                    { id: 'h8', text: "analytique", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Il est »." },
+                    { id: 'h4', text: "mon personnage préféré", target: "cest", hint: "Contient un adjectif possessif (mon) + nom, s'utilise avec « C'est »." },
+                    { id: 'h9', text: "fort", target: "ilest", hint: "Est un adjectif qualificatif, s'utilise avec « Il est »." }
+                ]
+            },
+            schtroumpfs: {
+                id: 'schtroumpfs',
+                name: 'Les Schtroumpfs',
+                badge: 'Bande dessinée (BD)',
+                desc: 'Créatures bleues sympathiques de Belgique.',
+                image: 'schtroumpfs1.jpg',
+                fallbackIcon: 'fa-users',
+                prefix1: "Ce sont",
+                prefix2: "Ils sont",
+                pronounType: "masculin pluriel",
+                items: [
+                    { id: 's5', text: "belges", target: "ilest", hint: "Est une nationalité au pluriel (adjectif), s'utilise avec « Ils sont »." },
+                    { id: 's1', text: "les Schtroumpfs", target: "cest", hint: "Nom propre / titre de groupe au pluriel, s'utilise avec « Ce sont »." },
+                    { id: 's6', text: "drôles", target: "ilest", hint: "Est un adjectif qualificatif au pluriel, s'utilise avec « Ils sont »." },
+                    { id: 's2', text: "des personnages de bande dessinée (BD)", target: "cest", hint: "Contient un article pluriel (des) + nom, s'utilise avec « Ce sont »." },
+                    { id: 's7', text: "courageux", target: "ilest", hint: "Est un adjectif qualificatif au pluriel, s'utilise avec « Ils sont »." },
+                    { id: 's3', text: "des créatures magiques", target: "cest", hint: "Contient un article pluriel (des) + nom, s'utilise avec « Ce sont »." },
+                    { id: 's4', text: "des personnages sympas", target: "cest", hint: "Contient un article pluriel (des) + nom, s'utilise avec « Ce sont »." }
+                ]
+            }
+        };
+
+        // State variables per character
+        let activeTabKey = 'marie';
+        // Object storing user placements
+        let userState = {
+            marie: {},
+            frida: {},
+            harry: {},
+            schtroumpfs: {}
+        };
+        // Stores validation results
+        let validationState = {
+            marie: { checked: false, feedback: null },
+            frida: { checked: false, feedback: null },
+            harry: { checked: false, feedback: null },
+            schtroumpfs: { checked: false, feedback: null }
+        };
+
+        window.addEventListener('DOMContentLoaded', () => {
+            selectTab('marie');
+            buildQuiz();
+        });
+
+        // Tab selection switcher
+        function selectTab(key) {
+            activeTabKey = key;
+            
+            // Update Tab style states
+            document.querySelectorAll('.char-tab').forEach(tab => {
+                tab.classList.remove('bg-slate-900', 'text-white', 'border-slate-900', 'shadow-md');
+                tab.classList.add('bg-white', 'text-slate-700');
+            });
+
+            const activeTabBtn = document.getElementById(`tab-${key}`);
+            if (activeTabBtn) {
+                activeTabBtn.classList.remove('bg-white', 'text-slate-700');
+                activeTabBtn.classList.add('bg-slate-900', 'text-white', 'border-slate-900', 'shadow-md');
+            }
+
+            renderWorkspace();
+        }
+
+        // Render current character layout: Image on Left, 2 Spaces on Right
+        function renderWorkspace() {
+            const char = charactersData[activeTabKey];
+            const charState = userState[activeTabKey];
+            const valState = validationState[activeTabKey];
+            const container = document.getElementById('character-workspace');
+
+            // Categorize items based on user placements
+            const poolItems = [];
+            const zone1Items = []; // C'est / Ce sont
+            const zone2Items = []; // Il est / Elle est / Ils sont
+
+            char.items.forEach(item => {
+                const placement = charState[item.id];
+                if (!placement) {
+                    poolItems.push(item);
+                } else if (placement === 'cest') {
+                    zone1Items.push(item);
+                } else if (placement === 'ilest') {
+                    zone2Items.push(item);
+                }
+            });
+
+            const totalItems = char.items.length;
+            const placedCount = zone1Items.length + zone2Items.length;
+            const progressPercent = Math.round((placedCount / totalItems) * 100);
+
+            container.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- LEFT COLUMN: Character Image & Badge Card -->
+                    <div class="lg:col-span-4 flex flex-col items-center">
+                        <div class="w-full bg-slate-900 rounded-2xl overflow-hidden shadow-md border-4 border-white relative group">
+                            <div class="relative w-full aspect-[4/5] bg-slate-800 flex items-center justify-center overflow-hidden">
+                                <img src="${char.image}" alt="${char.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.classList.add('hidden'); document.getElementById('fb-${char.id}').classList.remove('hidden');">
+                                <div id="fb-${char.id}" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-slate-800 text-white p-4 text-center">
+                                    <i class="fa-solid ${char.fallbackIcon} text-5xl text-slate-400 mb-3"></i>
+                                    <span class="font-bold text-lg">${char.name}</span>
+                                </div>
+                            </div>
+                            <div class="p-4 bg-gradient-to-t from-slate-950 via-slate-900/90 to-transparent text-white w-full">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="font-extrabold text-xl tracking-wide">${char.name}</h3>
+                                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-oif-blue text-white shadow-2xs">${char.badge}</span>
+                                </div>
+                                <p class="text-slate-300 text-xs mt-1 italic">${char.desc}</p>
+                            </div>
+                        </div>
+
+                        <!-- Progress Bar per character -->
+                        <div class="w-full mt-4 bg-slate-50 border border-slate-200 rounded-xl p-4 shadow-2xs">
+                            <div class="flex justify-between items-center text-xs font-bold text-slate-600 mb-2">
+                                <span>Complétions placées</span>
+                                <span class="text-oif-blue">${placedCount} / ${totalItems}</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                                <div class="bg-oif-green h-2.5 rounded-full transition-all duration-300" style="width: ${progressPercent}%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: Idea Completions Bank & 2 Dedicated Spaces -->
+                    <div class="lg:col-span-8 flex flex-col gap-6">
+                        
+                        <!-- Ideas Pool Bank -->
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 shadow-2xs">
+                            <div class="flex items-center justify-between mb-3">
+                                <h4 class="font-bold text-slate-800 text-sm flex items-center gap-2">
+                                    <i class="fa-solid fa-hand-pointer text-oif-blue"></i>
+                                    Compléments d'idées à faire glisser ou à attribuer :
+                                </h4>
+                                <button onclick="resetCharacter('${char.id}')" class="text-xs text-slate-500 hover:text-oif-red transition-colors font-medium flex items-center gap-1">
+                                    <i class="fa-solid fa-rotate-right"></i> Réinitialiser
+                                </button>
+                            </div>
+
+                            <div id="pool-zone" class="min-h-[100px] p-3 bg-white rounded-xl border-2 border-dashed border-slate-300 flex flex-wrap gap-2.5 items-center">
+                                ${poolItems.length === 0 ? 
+                                    `<span class="text-xs text-emerald-600 font-bold italic p-2"><i class="fa-solid fa-check-circle mr-1"></i> Tous les éléments ont été distribués ! Cliquez sur « Vérifier ».</span>` : 
+                                    poolItems.map(item => renderItemCard(item, char)).join('')
+                                }
+                            </div>
+                        </div>
+
+                        <!-- 2 Dedicated Spaces Side-by-Side -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            
+                            <!-- Space 1: C'est / Ce sont -->
+                            <div id="zone-cest" 
+                                 ondragover="allowDrop(event)" 
+                                 ondragleave="leaveDrop(event)" 
+                                 ondrop="handleDrop(event, 'cest')"
+                                 class="rounded-xl border-2 border-oif-blue/40 bg-blue-50/20 p-4 min-h-[260px] flex flex-col transition-all">
+                                
+                                <div class="flex items-center justify-between pb-3 mb-3 border-b border-blue-100">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-oif-blue"></span>
+                                        <h4 class="font-extrabold text-slate-900 text-base">Espace 1</h4>
+                                    </div>
+                                    <span class="text-sm font-black px-3 py-1 rounded-lg bg-oif-blue text-white shadow-2xs">
+                                        ${char.prefix1} + ...
+                                    </span>
+                                </div>
+                                <p class="text-xs text-slate-500 italic mb-3">Placez ici les compléments pour identifier (nom, article + nom, possessif).</p>
+                                
+                                <div class="flex-1 flex flex-col gap-2">
+                                    ${zone1Items.length === 0 ? 
+                                        `<div class="flex-1 border-2 border-dashed border-blue-200 rounded-lg flex items-center justify-center text-xs text-slate-400 italic p-4 text-center">Déposez les compléments pour « ${char.prefix1} » ici</div>` : 
+                                        zone1Items.map(item => renderPlacedCard(item, char, 'cest', valState)).join('')
+                                    }
+                                </div>
+                            </div>
+
+                            <!-- Space 2: Elle est / Il est / Ils sont -->
+                            <div id="zone-ilest" 
+                                 ondragover="allowDrop(event)" 
+                                 ondragleave="leaveDrop(event)" 
+                                 ondrop="handleDrop(event, 'ilest')"
+                                 class="rounded-xl border-2 border-oif-purple/40 bg-purple-50/20 p-4 min-h-[260px] flex flex-col transition-all">
+                                
+                                <div class="flex items-center justify-between pb-3 mb-3 border-b border-purple-100">
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-3 h-3 rounded-full bg-oif-purple"></span>
+                                        <h4 class="font-extrabold text-slate-900 text-base">Espace 2</h4>
+                                    </div>
+                                    <span class="text-sm font-black px-3 py-1 rounded-lg bg-oif-purple text-white shadow-2xs">
+                                        ${char.prefix2} + ...
+                                    </span>
+                                </div>
+                                <p class="text-xs text-slate-500 italic mb-3">Placez ici les compléments pour décrire (adjectif, nationalité, métier sans article).</p>
+
+                                <div class="flex-1 flex flex-col gap-2">
+                                    ${zone2Items.length === 0 ? 
+                                        `<div class="flex-1 border-2 border-dashed border-purple-200 rounded-lg flex items-center justify-center text-xs text-slate-400 italic p-4 text-center">Déposez les compléments pour « ${char.prefix2} » ici</div>` : 
+                                        zone2Items.map(item => renderPlacedCard(item, char, 'ilest', valState)).join('')
+                                    }
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Validation Controls & Detailed Error Feedback -->
+                        <div class="flex flex-col gap-4 pt-2">
+                            <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+                                <span class="text-xs font-semibold text-slate-500">
+                                    <i class="fa-solid fa-circle-info text-oif-blue mr-1"></i> Glissez les éléments ou utilisez les boutons rapides sur chaque carte.
+                                </span>
+                                <button onclick="checkCharacterAnswers('${char.id}')" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-oif-green text-white font-extrabold text-sm shadow-md hover:bg-emerald-700 active:scale-95 transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-circle-check"></i> Vérifier mes réponses (${char.name})
+                                </button>
+                            </div>
+
+                            <!-- Detailed Feedback Box -->
+                            <div id="feedback-panel-${char.id}">
+                                ${valState.checked ? renderFeedbackBox(char, valState) : ''}
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            `;
+        }
+
+        // Render card for item in pool
+        function renderItemCard(item, char) {
+            return `
+                <div id="item-${item.id}" 
+                     draggable="true" 
+                     ondragstart="handleDragStart(event, '${item.id}')"
+                     ondragend="handleDragEnd(event)"
+                     class="draggable-item bg-white border border-slate-300 hover:border-oif-blue px-3.5 py-2 rounded-xl shadow-2xs hover:shadow-md transition-all flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-800">
+                    <i class="fa-solid fa-grip-vertical text-slate-300"></i>
+                    <span>... ${item.text}</span>
+                    <div class="flex gap-1 ml-2">
+                        <button onclick="assignItem('${item.id}', 'cest')" class="px-2 py-1 rounded bg-blue-50 text-oif-blue hover:bg-oif-blue hover:text-white text-xs font-bold transition-colors">
+                            + ${char.prefix1}
+                        </button>
+                        <button onclick="assignItem('${item.id}', 'ilest')" class="px-2 py-1 rounded bg-purple-50 text-oif-purple hover:bg-oif-purple hover:text-white text-xs font-bold transition-colors">
+                            + ${char.prefix2}
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Render card for item placed inside a target space
+        function renderPlacedCard(item, char, currentZone, valState) {
+            let statusClasses = "bg-white border-slate-200 text-slate-800";
+            let statusIcon = "";
+
+            if (valState.checked) {
+                if (item.target === currentZone) {
+                    statusClasses = "bg-emerald-50 border-emerald-400 text-emerald-900";
+                    statusIcon = `<i class="fa-solid fa-circle-check text-emerald-600 text-base"></i>`;
+                } else {
+                    statusClasses = "bg-rose-50 border-rose-400 text-rose-900";
+                    statusIcon = `<i class="fa-solid fa-circle-xmark text-rose-600 text-base"></i>`;
+                }
+            }
+
+            const prefixText = currentZone === 'cest' ? char.prefix1 : char.prefix2;
+
+            return `
+                <div id="item-${item.id}"
+                     draggable="true" 
+                     ondragstart="handleDragStart(event, '${item.id}')"
+                     ondragend="handleDragEnd(event)"
+                     class="draggable-item p-3 rounded-xl border ${statusClasses} shadow-2xs flex items-center justify-between gap-2 text-xs sm:text-sm font-semibold">
+                    <div class="flex items-center gap-2">
+                        ${statusIcon}
+                        <span class="font-extrabold text-slate-500">${prefixText}</span>
+                        <span class="underline underline-offset-2">${item.text}</span>
+                    </div>
+                    <button onclick="unassignItem('${item.id}')" class="text-slate-400 hover:text-rose-600 p-1" title="Retirer">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            `;
+        }
+
+        function renderFeedbackBox(char, valState) {
+            if (valState.isPerfect) {
+                return `
+                    <div class="p-4 rounded-xl bg-emerald-50 border-2 border-emerald-300 text-emerald-900 flex items-start gap-3 shadow-2xs">
+                        <i class="fa-solid fa-circle-check text-emerald-600 text-2xl mt-0.5"></i>
+                        <div>
+                            <h5 class="font-extrabold text-base">Parfait ! Excellent travail ! 🎉</h5>
+                            <p class="text-xs sm:text-sm mt-1 font-medium">Vous avez placé tous les compléments d'idées de <strong>${char.name}</strong> dans les espaces corrects.</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            return `
+                <div class="p-4 rounded-xl bg-rose-50 border-2 border-rose-200 text-rose-950 flex flex-col gap-3 shadow-2xs">
+                    <div class="flex items-center gap-2 text-rose-700 font-extrabold text-base">
+                        <i class="fa-solid fa-triangle-exclamation text-xl"></i>
+                        <span>Analyse de vos réponses (${valState.correctCount} / ${valState.total} correctes)</span>
+                    </div>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        ${valState.errors.map(err => `
+                            <li class="bg-white p-3 rounded-lg border border-rose-200 flex items-start gap-2 shadow-2xs">
+                                <i class="fa-solid fa-xmark text-rose-600 mt-1"></i>
+                                <div>
+                                    <strong class="text-slate-900">« ${err.itemText} »</strong> : ${err.hint}
+                                </div>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </div>
+            `;
+        }
+
+        function handleDragStart(e, itemId) {
+            e.dataTransfer.setData('text/plain', itemId);
+            e.currentTarget.classList.add('opacity-40');
+        }
+
+        function handleDragEnd(e) {
+            e.currentTarget.classList.remove('opacity-40');
+        }
+
+        function allowDrop(e) {
+            e.preventDefault();
+            e.currentTarget.classList.add('drop-zone-active');
+        }
+
+        function leaveDrop(e) {
+            e.currentTarget.classList.remove('drop-zone-active');
+        }
+
+        function handleDrop(e, zoneTarget) {
+            e.preventDefault();
+            e.currentTarget.classList.remove('drop-zone-active');
+            const itemId = e.dataTransfer.getData('text/plain');
+            if (itemId) {
+                assignItem(itemId, zoneTarget);
+            }
+        }
+
+        function assignItem(itemId, zoneTarget) {
+            userState[activeTabKey][itemId] = zoneTarget;
+            validationState[activeTabKey].checked = false;
+            renderWorkspace();
+        }
+
+        function unassignItem(itemId) {
+            delete userState[activeTabKey][itemId];
+            validationState[activeTabKey].checked = false;
+            renderWorkspace();
+        }
+
+        function resetCharacter(charId) {
+            userState[charId] = {};
+            validationState[charId] = { checked: false, feedback: null };
+            renderWorkspace();
+        }
+
+        // Validation logic per character with explicit individual feedback
+        function checkCharacterAnswers(charId) {
+            const char = charactersData[charId];
+            const charState = userState[charId];
+            
+            let correctCount = 0;
+            const errors = [];
+            const unplaced = [];
+
+            char.items.forEach(item => {
+                const placement = charState[item.id];
+                if (!placement) {
+                    unplaced.push(item);
+                } else if (placement === item.target) {
+                    correctCount++;
+                } else {
+                    errors.push({
+                        itemText: item.text,
+                        hint: item.hint
+                    });
+                }
+            });
+
+            if (unplaced.length > 0) {
+                unplaced.forEach(u => {
+                    errors.push({
+                        itemText: u.text,
+                        hint: `Élément non placé. ${u.hint}`
+                    });
+                });
+            }
+
+            const isPerfect = (correctCount === char.items.length);
+
+            validationState[charId] = {
+                checked: true,
+                isPerfect: isPerfect,
+                correctCount: correctCount,
+                total: char.items.length,
+                errors: errors
+            };
+
+            renderWorkspace();
+        }
+
+        const quizItems = [
+            { question: "___ Marie Curie", options: ["C'est", "Elle est"], answer: 0 },
+            { question: "___ très intelligente", options: ["C'est", "Elle est"], answer: 1 },
+            { question: "___ la femme de Diego Rivera", options: ["C'est", "Elle est"], answer: 0 },
+            { question: "___ un magicien", options: ["C'est", "Il est"], answer: 0 },
+            { question: "___ britannique", options: ["C'est", "Il est"], answer: 1 },
+            { question: "___ des personnages de bande dessinée", options: ["Ce sont", "Ils sont"], answer: 0 },
+            { question: "___ drôles et belges", options: ["Ce sont", "Ils sont"], answer: 1 },
+            { question: "___ chimiste et physicienne", options: ["C'est une", "Elle est"], answer: 1 }
+        ];
+
+        function buildQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+
+            quizItems.forEach((q, idx) => {
+                const card = document.createElement('div');
+                card.className = 'p-4 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between gap-3 shadow-2xs';
+                card.innerHTML = `
+                    <div class="font-bold text-slate-800 text-sm">
+                        <span class="text-oif-blue mr-1.5">${idx + 1}.</span> ... ${q.question}
+                    </div>
+                    <div class="flex gap-2">
+                        ${q.options.map((opt, oIdx) => `
+                            <label class="flex-1 cursor-pointer select-none">
+                                <input type="radio" name="quiz-${idx}" value="${oIdx}" class="peer hidden">
+                                <div class="px-3 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-bold text-center peer-checked:bg-oif-blue peer-checked:text-white peer-checked:border-oif-blue hover:bg-slate-100 transition-all shadow-2xs">
+                                    ${opt}
+                                </div>
+                            </label>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function checkQuiz() {
+            let score = 0;
+            quizItems.forEach((q, idx) => {
+                const selected = document.querySelector(`input[name="quiz-${idx}"]:checked`);
+                const parentDiv = document.querySelectorAll('#quiz-container > div')[idx];
+                
+                if (selected && parseInt(selected.value) === q.answer) {
+                    score++;
+                    parentDiv.classList.remove('border-slate-200', 'border-rose-300');
+                    parentDiv.classList.add('border-emerald-400', 'bg-emerald-50/40');
+                } else {
+                    parentDiv.classList.remove('border-slate-200', 'border-emerald-400');
+                    parentDiv.classList.add('border-rose-300', 'bg-rose-50/40');
+                }
+            });
+
+            const resText = document.getElementById('quiz-result-text');
+            resText.innerHTML = `<span class="text-oif-blue">Score du quiz :</span> ${score} / ${quizItems.length} bonnes réponses !`;
+        }
+
+        // Speech synthesis player
+        function speakText(text, event) {
+            if (event) event.stopPropagation();
+            if (!isAudioEnabled) return;
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                utterance.rate = 0.88;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        function toggleAudio() {
+            isAudioEnabled = !isAudioEnabled;
+            const btn = document.getElementById('soundToggle');
+            if (isAudioEnabled) {
+                btn.innerHTML = `<i class="fa-solid fa-volume-high text-lg text-oif-blue"></i>`;
+                btn.title = "Audio activé";
+            } else {
+                btn.innerHTML = `<i class="fa-solid fa-volume-xmark text-lg text-slate-400"></i>`;
+                btn.title = "Audio désactivé";
+            }
+        }
+    </script>
+</body>
+</html>
